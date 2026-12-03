@@ -158,7 +158,7 @@ kbd{font:600 11px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--f
 <script>
 (()=>{
 const KEY="study-ledger-v1",TK="study-ledger-theme",$=i=>document.getElementById(i);
-const DEF=[["math","Mathematics","Essential Math for Data Science",60],["syntax","Advanced Syntax","Core Syntax / Minimalism",60],["cv","Computer Vision","Catch up with lectures",60],["morph","Morphology","Get notes and study",30],["phon","Laboratory Phonetics","Work on the project",30],["programming","Programming","Keep up the momentum",30],["polimi","POLIMI","Machine Learning course",60],["mit","MIT 6.S191","Introduction to Deep Learning",45],["cs50","Harvard CS50","CS50 coursework",45]].map(([id,name,note,minutes])=>({id,name,note,minutes}));
+const DEF = [];
 const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const today=key(new Date());
 let db;try{db=JSON.parse(localStorage.getItem(KEY)||"null")}catch{db=null}
